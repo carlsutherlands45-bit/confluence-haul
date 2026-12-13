@@ -1,252 +1,188 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Confluence Haul &amp; Delivery — Junk Removal, Hauling &amp; Local Delivery</title>
-<meta name="description" content="Text photos, get an upfront price, and we dispatch a vetted local truck. Junk removal, hauling, cleanouts, and local delivery for businesses in the St. Louis area.">
+<title>Confluence Haul &amp; Delivery — Junk Removal &amp; Hauling, St. Louis Area</title>
+<meta name="description" content="Text photos, get an upfront price, we dispatch a vetted local truck. Junk removal, hauling, cleanouts & local delivery in the St. Louis area. Call/text (314) 834-3683.">
 <style>
-  :root{
-    --ink:#14202b; --muted:#4d5f6e; --brand:#0e6b4f; --brand-dark:#0a513b;
-    --accent:#f2a81d; --bg:#f7f5f0; --card:#ffffff; --line:#e2ded2; --radius:14px;
-  }
-  *{box-sizing:border-box;margin:0;padding:0}
-  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55}
-  .wrap{max-width:960px;margin:0 auto;padding:0 18px}
-  header{background:var(--ink);color:#fff;padding:14px 0;position:sticky;top:0;z-index:10}
-  header .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
-  .logo{font-weight:800;font-size:1.15rem;letter-spacing:.2px}
-  .logo span{color:var(--accent)}
-  .callbtn{background:var(--accent);color:#1a1405;font-weight:700;padding:9px 16px;border-radius:999px;text-decoration:none;font-size:.95rem}
-  .hero{padding:52px 0 40px;text-align:center}
-  .hero h1{font-size:2.15rem;line-height:1.18;margin-bottom:14px}
-  .hero h1 em{color:var(--brand);font-style:normal}
-  .hero p{color:var(--muted);font-size:1.08rem;max-width:620px;margin:0 auto 24px}
-  .cta-row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
-  .btn{display:inline-block;padding:14px 26px;border-radius:999px;font-weight:700;text-decoration:none;font-size:1rem;border:2px solid var(--brand)}
-  .btn-primary{background:var(--brand);color:#fff}
-  .btn-primary:active{background:var(--brand-dark)}
-  .btn-ghost{background:transparent;color:var(--brand)}
-  .area{margin-top:18px;font-size:.95rem;color:var(--muted)}
-  section{padding:38px 0}
-  h2{font-size:1.55rem;margin-bottom:8px;text-align:center}
-  .sub{text-align:center;color:var(--muted);max-width:600px;margin:0 auto 26px}
-  .grid{display:grid;grid-template-columns:1fr;gap:16px}
-  @media(min-width:700px){.grid{grid-template-columns:repeat(3,1fr)}.grid-2{grid-template-columns:repeat(2,1fr)}}
-  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
-  .card h3{font-size:1.1rem;margin-bottom:8px}
-  .card p,.card li{color:var(--muted);font-size:.97rem}
-  .card ul{list-style:none}
-  .card li{padding:3px 0 3px 20px;position:relative}
-  .card li::before{content:"✓";position:absolute;left:0;color:var(--brand);font-weight:700}
-  .steps{display:grid;grid-template-columns:1fr;gap:16px;counter-reset:step}
-  @media(min-width:700px){.steps{grid-template-columns:repeat(4,1fr)}}
-  .step{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px;text-align:center}
-  .step .num{width:40px;height:40px;border-radius:50%;background:var(--brand);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;margin:0 auto 12px;font-size:1.1rem}
-  .step h3{font-size:1.02rem;margin-bottom:6px}
-  .step p{color:var(--muted);font-size:.93rem}
-  .price-card{text-align:center}
-  .price-card .load{font-weight:700;text-transform:uppercase;letter-spacing:.06em;font-size:.82rem;color:var(--muted)}
-  .price-card .amt{font-size:1.7rem;font-weight:800;color:var(--brand);margin:8px 0}
-  .price-card p{color:var(--muted);font-size:.93rem}
-  .note{text-align:center;color:var(--muted);font-size:.9rem;margin-top:16px;max-width:640px;margin-left:auto;margin-right:auto}
-  form{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px;max-width:620px;margin:0 auto}
-  label{display:block;font-weight:600;font-size:.93rem;margin:14px 0 5px}
-  label:first-child{margin-top:0}
-  input,select,textarea{width:100%;padding:12px;border:1px solid #c9c4b4;border-radius:10px;font-size:1rem;font-family:inherit;background:#fff}
-  textarea{min-height:96px;resize:vertical}
-  .hint{font-size:.86rem;color:var(--muted);margin-top:5px}
-  .form-btns{display:grid;grid-template-columns:1fr;gap:10px;margin-top:20px}
-  @media(min-width:560px){.form-btns{grid-template-columns:1fr 1fr}}
-  .form-btns button,.form-btns a{padding:14px;border-radius:999px;font-weight:700;font-size:1rem;text-align:center;text-decoration:none;cursor:pointer;border:2px solid var(--brand)}
-  .form-btns button{background:var(--brand);color:#fff}
-  .form-btns a{background:#fff;color:var(--brand)}
-  details{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px 20px;margin-bottom:10px;max-width:760px;margin-left:auto;margin-right:auto}
-  summary{font-weight:700;cursor:pointer}
-  details p{color:var(--muted);margin-top:8px;font-size:.96rem}
-  footer{background:var(--ink);color:#c7d2db;padding:34px 0;text-align:center;font-size:.93rem}
-  footer strong{color:#fff}
-  footer a{color:var(--accent)}
-</style>
-</head>
-<body>
+:root{--ink:#0d1620;--muted:#54687a;--brand:#0a7a52;--brand2:#06b877;--accent:#ffb020;--hot:#ff6a00;--bg:#f6f4ee;--card:#fff;--line:#e4dfd0;--r:18px}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55;padding-bottom:74px}
+.wrap{max-width:1020px;margin:0 auto;padding:0 18px}
+header{background:rgba(13,22,32,.96);color:#fff;padding:13px 0;position:sticky;top:0;z-index:20;box-shadow:0 6px 24px rgba(0,0,0,.25)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.logo{font-weight:900;font-size:1.18rem}.logo span{color:var(--accent)}
+.callbtn{background:linear-gradient(90deg,var(--accent),var(--hot));color:#221100;font-weight:900;padding:11px 18px;border-radius:999px;text-decoration:none;white-space:nowrap;box-shadow:0 6px 18px rgba(255,150,0,.4)}
+.hero{background:radial-gradient(900px 420px at 85% -10%,rgba(6,184,119,.5),transparent 60%),radial-gradient(700px 380px at 0 110%,rgba(255,176,32,.35),transparent 55%),linear-gradient(150deg,#0d1620,#123524);color:#fff;padding:64px 0 54px;text-align:center}
+.eyebrow{display:inline-block;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:6px 16px;font-weight:800;font-size:.88rem;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
+.hero h1{font-size:clamp(2.3rem,7vw,4rem);line-height:1.04;font-weight:900;margin:20px 0 16px}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--accent),var(--hot));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:#cfe0d8;font-size:1.18rem;max-width:660px;margin:0 auto 30px}
+.cta-row{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-block;padding:17px 34px;border-radius:999px;font-weight:900;text-decoration:none;font-size:1.08rem;min-height:54px}
+.btn-primary{background:linear-gradient(90deg,var(--accent),var(--hot));color:#221100;box-shadow:0 12px 32px rgba(255,150,0,.45);transition:transform .15s}
+.btn-primary:hover{transform:translateY(-2px) scale(1.02)}
+.btn-ghost{background:rgba(255,255,255,.08);color:#fff;border:2px solid rgba(255,255,255,.5)}
+.area{margin-top:22px;color:#cfe0d8;font-size:1rem}.area strong{color:#fff}
+.trustbar{background:var(--ink);color:#fff}
+.trustbar .wrap{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;padding-top:16px;padding-bottom:16px}
+.trustbar span{font-weight:800;font-size:.95rem}.trustbar b{color:var(--accent)}
+section{padding:52px 0}h2{font-size:clamp(1.7rem,4.5vw,2.3rem);font-weight:900;text-align:center;margin-bottom:10px}
+.sub{text-align:center;color:var(--muted);max-width:640px;margin:0 auto 32px;font-size:1.05rem}
+.grid{display:grid;grid-template-columns:1fr;gap:18px}
+@media(min-width:720px){.grid{grid-template-columns:repeat(3,1fr)}.grid-2{grid-template-columns:repeat(2,1fr)}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:26px;box-shadow:0 10px 28px rgba(20,32,43,.07)}
+.card h3{font-size:1.18rem;margin-bottom:10px}.card p,.card li{color:var(--muted)}
+.card ul{list-style:none}.card li{padding:4px 0 4px 24px;position:relative}
+.card li::before{content:"✓";position:absolute;left:0;color:var(--brand);font-weight:900}
+.ba{display:grid;grid-template-columns:1fr auto 1fr;gap:14px;align-items:center;max-width:820px;margin:0 auto}
+.ba .panel{border-radius:var(--r);padding:26px 16px;text-align:center;font-weight:900}
+.ba .before{background:linear-gradient(160deg,#3a3f47,#191d23);color:#d7dce2}
+.ba .after{background:linear-gradient(160deg,var(--brand2),var(--brand));color:#fff}
+.ba .big{font-size:2.6rem;display:block;margin-bottom:8px}
+.ba .arrow{font-size:2.2rem;font-weight:900;color:var(--hot)}
+.steps{display:grid;grid-template-columns:1fr;gap:18px}
+@media(min-width:720px){.steps{grid-template-columns:repeat(4,1fr)}}
+.step{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:26px 20px;text-align:center;box-shadow:0 10px 28px rgba(20,32,43,.07)}
+.step .num{width:50px;height:50px;border-radius:50%;background:linear-gradient(135deg,var(--accent),var(--hot));color:#221100;font-weight:900;display:flex;align-items:center;justify-content:center;margin:0 auto 14px;font-size:1.3rem}
+.step h3{margin-bottom:7px}.step p{color:var(--muted);font-size:.95rem}
+.price-card{text-align:center;position:relative}
+.price-card .load{font-weight:900;text-transform:uppercase;letter-spacing:.08em;font-size:.85rem;color:var(--muted)}
+.price-card .amt{font-size:2.2rem;font-weight:900;color:var(--brand);margin:10px 0}
+.price-card p{color:var(--muted)}
+.price-card.featured{border:3px solid var(--accent);transform:scale(1.03);box-shadow:0 20px 44px rgba(255,150,0,.28)}
+.ribbon{position:absolute;top:-15px;left:50%;transform:translateX(-50%);background:linear-gradient(90deg,var(--accent),var(--hot));color:#221100;font-weight:900;padding:5px 18px;border-radius:999px;font-size:.85rem;white-space:nowrap}
+.truckbar{height:14px;border-radius:99px;background:#e9e4d4;overflow:hidden;margin:14px 0 4px}
+.truckbar i{display:block;height:100%;background:linear-gradient(90deg,var(--brand2),var(--accent))}
+.note{text-align:center;color:var(--muted);margin:20px auto 0;max-width:680px}
+form{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:30px;max-width:640px;margin:0 auto;box-shadow:0 22px 50px rgba(20,32,43,.12)}
+label{display:block;font-weight:800;font-size:.95rem;margin:16px 0 6px}label:first-child{margin-top:0}
+input,select,textarea{width:100%;padding:14px;border:2px solid #d8d2bf;border-radius:12px;font-size:1rem;font-family:inherit;background:#fff}
+input:focus,select:focus,textarea:focus{outline:3px solid rgba(6,184,119,.35);border-color:var(--brand)}
+textarea{min-height:100px;resize:vertical}.hint{font-size:.9rem;color:var(--muted);margin-top:7px}
+.form-btns{display:grid;grid-template-columns:1fr;gap:12px;margin-top:24px}
+@media(min-width:560px){.form-btns{grid-template-columns:1fr 1fr}}
+.form-btns button,.form-btns a{padding:16px;border-radius:999px;font-weight:900;font-size:1.05rem;text-align:center;text-decoration:none;cursor:pointer;min-height:54px}
+.form-btns button{background:linear-gradient(90deg,var(--accent),var(--hot));color:#221100;border:0}
+.form-btns a{background:#fff;color:var(--brand);border:2px solid var(--brand)}
+details{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:18px 22px;margin:0 auto 12px;max-width:800px}
+summary{font-weight:800;cursor:pointer;font-size:1.02rem}details p{color:var(--muted);margin-top:9px}
+.final{background:radial-gradient(700px 340px at 80% 0,rgba(255,176,32,.4),transparent 55%),linear-gradient(150deg,#0d1620,#123524);color:#fff;text-align:center;border-radius:26px;padding:52px 22px;max-width:920px;margin:0 auto}
+.final h2{color:#fff}.final p{color:#cfe0d8;max-width:580px;margin:0 auto 28px;font-size:1.1rem}
+footer{background:var(--ink);color:#b9c9d4;padding:38px 0 30px;text-align:center}
+footer strong{color:#fff;font-size:1.1rem}footer a{color:var(--accent);font-weight:800}
+.stickybar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:grid;grid-template-columns:1fr 1fr 1.2fr;gap:8px;padding:10px;background:rgba(13,22,32,.97);box-shadow:0 -8px 28px rgba(0,0,0,.35)}
+.stickybar a{text-align:center;text-decoration:none;font-weight:900;padding:15px 6px;border-radius:999px;font-size:1rem;min-height:52px}
+.stickybar .call{background:#fff;color:var(--ink)}
+.stickybar .text{background:var(--brand2);color:#fff}
+.stickybar .quote{background:linear-gradient(90deg,var(--accent),var(--hot));color:#221100}
+@media(min-width:820px){body{padding-bottom:0}.stickybar{display:none}}
+</style></head><body>
+<header><div class="wrap"><div class="logo">🚚 Confluence <span>Haul &amp; Delivery</span></div>
+<a class="callbtn" href="tel:+13148343683">📞 (314) 834-3683</a></div></header>
 
-<header>
-  <div class="wrap">
-    <div class="logo">Confluence <span>Haul &amp; Delivery</span></div>
-    <!-- PLACEHOLDER: replace 0000000000 with the business phone number (digits only) and the display text -->
-    <a class="callbtn" href="tel:+13148343683">Call / Text (314) 834-3683</a>
-  </div>
-</header>
-
-<div class="hero">
-  <div class="wrap">
-    <h1>Need it hauled or delivered?<br><em>Text photos. Get a price. Done.</em></h1>
-    <p>We connect you with vetted local truck owners for junk removal, hauling, cleanouts, and local delivery — one call, upfront pricing, no surprises.</p>
-    <div class="cta-row">
-      <a class="btn btn-primary" href="#quote">Get My Free Quote</a>
-      <!-- PLACEHOLDER: replace 0000000000 with the business phone number -->
-      <a class="btn btn-ghost" href="sms:+13148343683?&body=Hi%2C%20I%20need%20a%20hauling%20quote.%20Here%20are%20photos%3A">Text Photos Instead</a>
-    </div>
-    <!-- PLACEHOLDER: confirm exact service area / town -->
-    <p class="area">Serving the <strong>St. Louis area</strong> and nearby communities.</p>
-  </div>
+<div class="hero"><div class="wrap">
+<span class="eyebrow">St. Louis Area · Junk Removal · Hauling · Delivery</span>
+<h1>Need it gone?<br><em>Text photos. Get a price. Done.</em></h1>
+<p>We dispatch vetted local truck owners for junk removal, cleanouts, hauling and business delivery — upfront pricing, one call, no surprises at the curb.</p>
+<div class="cta-row">
+<a class="btn btn-primary" href="#quote">Get My Free Quote →</a>
+<a class="btn btn-ghost" href="sms:+13148343683?&body=Hi%2C%20I%20need%20a%20hauling%20quote.%20Here%20are%20photos%3A">📸 Text Photos Instead</a>
 </div>
+<p class="area">Serving the <strong>St. Louis area</strong> and nearby communities · Single items from <strong>$75</strong></p>
+</div></div>
 
-<section>
-  <div class="wrap">
-    <h2>What we do</h2>
-    <p class="sub">One point of contact for the jobs that need a truck. We quote it, schedule it, and dispatch a vetted local hauler.</p>
-    <div class="grid">
-      <div class="card">
-        <h3>🛋️ Junk removal &amp; cleanouts</h3>
-        <ul>
-          <li>Furniture, mattresses &amp; appliances</li>
-          <li>Garage, basement &amp; attic cleanouts</li>
-          <li>Yard waste &amp; renovation debris</li>
-          <li>Estate, rental &amp; foreclosure cleanouts</li>
-        </ul>
-      </div>
-      <div class="card">
-        <h3>🚚 Hauling</h3>
-        <ul>
-          <li>Single items to full truckloads</li>
-          <li>Hot tubs, sheds &amp; bulky items</li>
-          <li>Construction &amp; remodel debris</li>
-          <li>Curbside or full-service pickup</li>
-        </ul>
-      </div>
-      <div class="card">
-        <h3>📦 Local delivery for businesses</h3>
-        <ul>
-          <li>Furniture &amp; appliance store overflow</li>
-          <li>Florist, bakery &amp; parts-store routes</li>
-          <li>Same-day and scheduled deliveries</li>
-          <li>Recurring routes — one call, handled</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
+<div class="trustbar"><div class="wrap">
+<span>💲 <b>Upfront</b> pricing</span><span>📸 <b>Completion</b> photos</span><span>🤝 <b>Vetted local</b> haulers</span><span>♻️ <b>Legal</b> disposal</span><span>💳 <b>Secure</b> card payment</span>
+</div></div>
 
-<section>
-  <div class="wrap">
-    <h2>How it works</h2>
-    <p class="sub">No site visits, no hourly meters, no haggling at the curb.</p>
-    <div class="steps">
-      <div class="step"><div class="num">1</div><h3>Text photos</h3><p>Send a few photos of what needs to go — or fill out the quote form below.</p></div>
-      <div class="step"><div class="num">2</div><h3>Get an upfront price</h3><p>We price by load size and confirm the total before anything is loaded.</p></div>
-      <div class="step"><div class="num">3</div><h3>We dispatch a local truck</h3><p>A vetted local hauler shows up in the agreed window and does the lifting.</p></div>
-      <div class="step"><div class="num">4</div><h3>Pay securely</h3><p>Pay by card through a secure payment link. You get completion photos when it's done.</p></div>
-    </div>
-  </div>
-</section>
+<section><div class="wrap">
+<h2>From pile to gone</h2>
+<p class="sub">Garage, basement, rental, whole property — if it needs a truck, we coordinate it.</p>
+<div class="ba">
+<div class="panel before"><span class="big">🛋️📦🗄️</span>BEFORE<br><small>Cluttered, heavy, in your way</small></div>
+<div class="arrow">➜</div>
+<div class="panel after"><span class="big">✨🏠✨</span>AFTER<br><small>Clear space, photos to prove it</small></div>
+</div></div></section>
 
-<section>
-  <div class="wrap">
-    <h2>Honest pricing guide</h2>
-    <p class="sub">Typical ranges for junk removal and hauling, priced by how much of the truck your load fills. Your exact quote comes from your photos — confirmed before we load.</p>
-    <div class="grid">
-      <div class="card price-card">
-        <div class="load">Quarter load</div>
-        <div class="amt">$125–$200</div>
-        <p>A couch, a mattress set, a few appliances, or a small pile of clutter.</p>
-      </div>
-      <div class="card price-card">
-        <div class="load">Half load</div>
-        <div class="amt">$225–$350</div>
-        <p>A garage corner, a bedroom set, or a medium cleanout.</p>
-      </div>
-      <div class="card price-card">
-        <div class="load">Full load</div>
-        <div class="amt">$400–$650</div>
-        <p>Whole-room or whole-property cleanouts, heavy debris, big piles.</p>
-      </div>
-    </div>
-    <p class="note">Single-item pickups start around $75–$125. Local delivery for businesses is quoted per stop or per route. Heavy material (concrete, dirt, shingles), stairs, and long carry distances can affect the final quote — we'll tell you before you commit, never after.</p>
-  </div>
-</section>
+<section style="padding-top:0"><div class="wrap">
+<h2>What we do</h2><p class="sub">One point of contact for every job that needs a truck.</p>
+<div class="grid">
+<div class="card"><h3>🛋️ Junk removal &amp; cleanouts</h3><ul><li>Furniture, mattresses &amp; appliances</li><li>Garage, basement &amp; attic cleanouts</li><li>Yard waste &amp; renovation debris</li><li>Estate, rental &amp; foreclosure cleanouts</li></ul></div>
+<div class="card"><h3>🚚 Hauling</h3><ul><li>Single items to full truckloads</li><li>Hot tubs, sheds &amp; bulky items</li><li>Construction &amp; remodel debris</li><li>Curbside or full-service pickup</li></ul></div>
+<div class="card"><h3>📦 Local delivery for businesses</h3><ul><li>Furniture &amp; appliance store overflow</li><li>Florist, bakery &amp; parts-store routes</li><li>Same-day and scheduled deliveries</li><li>Recurring routes — one call, handled</li></ul></div>
+</div></div></section>
 
-<section>
-  <div class="wrap">
-    <h2>Why people use us</h2>
-    <p class="sub">We're a local dispatch service — our job is making sure the right truck shows up and the job gets finished right.</p>
-    <div class="grid grid-2">
-      <div class="card"><h3>💲 Upfront pricing</h3><p>The price we quote from your photos is the price you pay. If the load is bigger than the photos showed, we confirm any change with you before loading — no curb-side surprises.</p></div>
-      <div class="card"><h3>📸 Completion photos</h3><p>Every job ends with before/after photos sent to you, so you can see the space cleared even if you're not home.</p></div>
-      <div class="card"><h3>🤝 Vetted local haulers</h3><p>We work with independent local truck owners we know by name — checked out before their first job, and paid the same day they complete yours.</p></div>
-      <div class="card"><h3>♻️ Legal disposal</h3><p>Loads go to proper disposal and recycling facilities. We ask our haulers for dump receipts — your junk never ends up dumped on a back road with your name on it.</p></div>
-    </div>
-  </div>
-</section>
+<section style="padding-top:0"><div class="wrap">
+<h2>How it works</h2><p class="sub">No site visits. No hourly meters. No haggling at the curb.</p>
+<div class="steps">
+<div class="step"><div class="num">1</div><h3>Text photos</h3><p>Send a few photos of what needs to go — or use the quote form.</p></div>
+<div class="step"><div class="num">2</div><h3>Get an upfront price</h3><p>Priced by load size, confirmed before anything is loaded.</p></div>
+<div class="step"><div class="num">3</div><h3>We dispatch a local truck</h3><p>A vetted local hauler shows up in the agreed window.</p></div>
+<div class="step"><div class="num">4</div><h3>Pay securely</h3><p>Card payment by secure link. Completion photos when done.</p></div>
+</div></div></section>
 
-<section id="quote">
-  <div class="wrap">
-    <h2>Get your free quote</h2>
-    <p class="sub">Fill this out and send it by text or email. Attach photos in your text or email — photos get you the fastest, most accurate price.</p>
-    <form id="quoteForm">
-      <label for="qname">Your name</label>
-      <input id="qname" type="text" autocomplete="name" placeholder="e.g. Jamie Smith">
-      <label for="qphone">Your phone number</label>
-      <input id="qphone" type="tel" autocomplete="tel" placeholder="So we can text your quote back">
-      <label for="qtype">What do you need?</label>
-      <select id="qtype">
-        <option>Junk removal</option>
-        <option>Hauling / cleanout</option>
-        <option>Local delivery (business)</option>
-        <option>Something else</option>
-      </select>
-      <label for="qdesc">Describe the job</label>
-      <textarea id="qdesc" placeholder="What items, roughly how much, any stairs or tight spaces, and your town/ZIP."></textarea>
-      <p class="hint">📸 Tip: after tapping send, attach 2–4 photos of the items in the same text/email thread.</p>
-      <div class="form-btns">
-        <button type="button" id="sendText">Send by Text</button>
-        <a id="sendEmail" href="#">Send by Email</a>
-      </div>
-    </form>
-  </div>
-</section>
+<section style="padding-top:0"><div class="wrap">
+<h2>Honest pricing guide</h2>
+<p class="sub">Priced by how much of the truck your load fills. Your exact quote comes from your photos — confirmed before we load.</p>
+<div class="grid">
+<div class="card price-card"><div class="load">Quarter load</div><div class="truckbar"><i style="width:25%"></i></div><div class="amt">$125–$200</div><p>A couch, a mattress set, a few appliances, a small pile.</p></div>
+<div class="card price-card featured"><span class="ribbon">⭐ Most common</span><div class="load">Half load</div><div class="truckbar"><i style="width:50%"></i></div><div class="amt">$225–$350</div><p>A garage corner, a bedroom set, a medium cleanout.</p></div>
+<div class="card price-card"><div class="load">Full load</div><div class="truckbar"><i style="width:100%"></i></div><div class="amt">$400–$650</div><p>Whole-room or whole-property cleanouts, big piles.</p></div>
+</div>
+<p class="note">Single-item pickups start around <b>$75–$125</b>. Business delivery quoted per stop or per route. Heavy material, stairs and long carries can affect the quote — we tell you before you commit, never after.</p>
+<div class="cta-row" style="margin-top:28px"><a class="btn btn-primary" href="#quote">Get My Free Quote →</a></div>
+</div></section>
 
-<section>
-  <div class="wrap">
-    <h2>Questions</h2>
-    <p class="sub"></p>
-    <details>
-      <summary>How fast can you come?</summary>
-      <p>Often same-week, sometimes next-day depending on hauler availability in your area. Text photos early in the day for the best shot at a fast slot — we'll give you a real window, not a vague promise.</p>
-    </details>
-    <details>
-      <summary>Do I need to be home?</summary>
-      <p>Not if the items are accessible (curbside, driveway, open garage). We confirm the price from photos, you pay by secure link, and we send completion photos when it's done.</p>
-    </details>
-    <details>
-      <summary>What can't you take?</summary>
-      <p>Hazardous materials — chemicals, liquid paint, asbestos, fuel, and similar. Tires and batteries may cost extra or be refused depending on disposal rules. If you're not sure, ask when you send photos.</p>
-    </details>
-    <details>
-      <summary>How do I pay?</summary>
-      <p>By card through a secure payment link we text or email you. No cash needed, and you get a receipt. Business delivery routes can be billed on a regular schedule.</p>
-    </details>
-    <details>
-      <summary>Who actually does the hauling?</summary>
-      <p>Independent local truck owners we dispatch and coordinate. We handle quoting, scheduling, and payment; they handle the lifting and hauling. One call to us and it's handled.</p>
-    </details>
-    <details>
-      <summary>I'm a business — can you handle our deliveries?</summary>
-      <p>Yes. Furniture and appliance overflow, florist and bakery routes, parts runs — tell us your volume and schedule and we'll quote per stop or per route.</p>
-    </details>
-  </div>
-</section>
+<section style="padding-top:0"><div class="wrap">
+<h2>Why people use us</h2><p class="sub">We're a local dispatch service — our job is the right truck, on time, finished right.</p>
+<div class="grid grid-2">
+<div class="card"><h3>💲 Upfront pricing</h3><p>The price from your photos is the price you pay. Bigger than the photos showed? We confirm any change before loading.</p></div>
+<div class="card"><h3>📸 Completion photos</h3><p>Before/after photos on every job — see the space cleared even if you're not home.</p></div>
+<div class="card"><h3>🤝 Vetted local haulers</h3><p>Independent local truck owners we know by name, checked before their first job and paid the same day.</p></div>
+<div class="card"><h3>♻️ Legal disposal</h3><p>Proper disposal and recycling, dump receipts requested. Your junk never ends up on a back road with your name on it.</p></div>
+</div></div></section>
 
-<footer>
-  <div class="wrap">
-    <p><strong>Confluence Haul &amp; Delivery</strong></p>
-    <!-- PLACEHOLDER: replace phone and email -->
-    <p>Call or text <a href="tel:+13148343683">(314) 834-3683</a> · <a href="mailto:carlsutherlands45@gmail.com">carlsutherlands45@gmail.com</a></p>
-    <p>Serving the St. Louis area · Junk removal · Hauling · Local delivery dispatch</p>
-  </div>
-</footer>
+<section id="quote" style="padding-top:0"><div class="wrap">
+<h2>Get your free quote</h2>
+<p class="sub">Send by text or email — attach photos for the fastest, most accurate price.</p>
+<form id="quoteForm">
+<label for="qname">Your name</label><input id="qname" type="text" autocomplete="name" placeholder="e.g. Jamie Smith">
+<label for="qphone">Your phone number</label><input id="qphone" type="tel" autocomplete="tel" placeholder="So we can text your quote back">
+<label for="qtype">What do you need?</label>
+<select id="qtype"><option>Junk removal</option><option>Hauling / cleanout</option><option>Local delivery (business)</option><option>Something else</option></select>
+<label for="qdesc">Describe the job</label>
+<textarea id="qdesc" placeholder="What items, roughly how much, any stairs or tight spaces, and your town/ZIP."></textarea>
+<p class="hint">📸 Tip: after tapping send, attach 2–4 photos in the same thread.</p>
+<div class="form-btns"><button type="button" id="sendText">📱 Send by Text</button><a id="sendEmail" href="#">✉️ Send by Email</a></div>
+</form></div></section>
 
+<section style="padding-top:0"><div class="wrap">
+<h2>Questions</h2><p class="sub"></p>
+<details><summary>How fast can you come?</summary><p>Often same-week, sometimes next-day depending on hauler availability. Text photos early in the day for the best shot at a fast slot — we'll give you a real window, not a vague promise.</p></details>
+<details><summary>Do I need to be home?</summary><p>Not if items are accessible (curbside, driveway, open garage). We confirm price from photos, you pay by secure link, we send completion photos.</p></details>
+<details><summary>What can't you take?</summary><p>Hazardous materials — chemicals, liquid paint, asbestos, fuel. Tires and batteries may cost extra or be refused. Not sure? Ask when you send photos.</p></details>
+<details><summary>How do I pay?</summary><p>By card through a secure payment link we text or email. No cash needed, receipt included. Business routes can be billed on schedule.</p></details>
+<details><summary>Who actually does the hauling?</summary><p>Independent local truck owners we dispatch and coordinate. We handle quoting, scheduling and payment; they handle the lifting. One call and it's handled.</p></details>
+<details><summary>I'm a business — can you handle our deliveries?</summary><p>Yes — furniture/appliance overflow, florist and bakery routes, parts runs. Tell us volume and schedule; we quote per stop or per route.</p></details>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap"><div class="final">
+<h2>That pile isn't getting smaller.</h2>
+<p>Text us photos today and get an upfront price from a vetted local truck. Free quote, no obligation.</p>
+<div class="cta-row"><a class="btn btn-primary" href="sms:+13148343683?&body=Hi%2C%20I%20need%20a%20hauling%20quote.%20Here%20are%20photos%3A">📸 Text Photos Now</a>
+<a class="btn btn-ghost" href="tel:+13148343683">📞 Call (314) 834-3683</a></div>
+</div></div></section>
+
+<footer><div class="wrap">
+<p><strong>Confluence Haul &amp; Delivery</strong></p>
+<p>Call or text <a href="tel:+13148343683">(314) 834-3683</a> · <a href="mailto:carlsutherlands45@gmail.com">carlsutherlands45@gmail.com</a></p>
+<p>Serving the St. Louis area · Junk removal · Hauling · Local delivery dispatch</p>
+</div></footer>
+
+<nav class="stickybar" aria-label="Quick contact">
+<a class="call" href="tel:+13148343683">📞 Call</a>
+<a class="text" href="sms:+13148343683?&body=Hi%2C%20I%20need%20a%20hauling%20quote.%20Here%20are%20photos%3A">📸 Text Photos</a>
+<a class="quote" href="#quote">Free Quote →</a>
+</nav>
 <script>
   // PLACEHOLDERS — replace with the real business phone (digits, with country code) and email.
   var BUSINESS_PHONE = "13148343683";
@@ -277,6 +213,4 @@
     var body = encodeURIComponent(buildMessage());
     window.location.href = "mailto:" + BUSINESS_EMAIL + "?subject=" + subject + "&body=" + body;
   });
-</script>
-</body>
-</html>
+</script></body></html>
